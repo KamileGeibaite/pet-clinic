@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "petsClinic",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

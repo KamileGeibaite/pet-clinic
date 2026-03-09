@@ -1,0 +1,15 @@
+meta {
+  name: AllPets
+  type: http
+  seq: 5
+}
+
+get {
+  url: http://localhost:3001/api/v1/pets
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

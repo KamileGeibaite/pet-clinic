@@ -1,0 +1,24 @@
+meta {
+  name: CreateAppointment
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:3001/api/v1/appointments
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "pet_id":3 ,
+    "appointment_time": "2026-03-23T13:41:00.000Z",
+    "notes": "vaccination"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

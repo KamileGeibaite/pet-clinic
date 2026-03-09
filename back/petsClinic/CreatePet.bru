@@ -1,0 +1,25 @@
+meta {
+  name: CreatePet
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:3001/api/v1/pets
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Luffy",
+    "species": "Dog",
+    "breed": "Golden Retriever",
+    "age_years": 3
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
